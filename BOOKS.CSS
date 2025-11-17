@@ -1,0 +1,82 @@
+body {
+    background: linear-gradient(135deg, #fffafc, #f7f3f9);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #444;
+    overflow-x: hidden;
+}
+
+/* Navbar */
+.navbar {
+    background: #fff !important;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+.navbar-brand {
+    color: #d63384 !important;
+    font-size: 1.5rem;
+}
+
+.text-gradient {
+    background: linear-gradient(45deg, #d63384, #a24bcf);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Cards */
+.card {
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(212, 148, 182, 0.15);
+    transition: all 0.3s ease;
+    background: #fff;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(212, 148, 182, 0.25);
+}
+
+.card img {
+    height: 250px;
+    object-fit: cover;
+    border-radius: 20px 20px 0 0;
+}
+
+.card-title {
+    font-weight: bold;
+    color: #a24bcf;
+    text-align: center;
+}
+
+.btn-read {
+    background: linear-gradient(45deg, #d63384, #a24bcf);
+    color: #fff;
+    border: none;
+    border-radius: 25px;
+    padding: 8px 25px;
+    transition: all 0.3s ease;
+}
+
+.btn-read:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(212, 148, 182, 0.3);
+}
+
+/* Modal */
+.modal-content {
+    border-radius: 15px;
+    overflow: hidden;
+    border: 2px solid #f7e1f0;
+}
+
+.modal-header {
+    background: linear-gradient(45deg, #d63384, #a24bcf);
+    color: #fff;
+}
+
+@media (max-width: 768px) {
+    .card {
+        margin: 10px auto;
+        width: 90% !important;
+    }
+}
